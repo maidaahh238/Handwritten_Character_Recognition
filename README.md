@@ -1,6 +1,6 @@
 #  Handwritten Character Recognition
 
-A personal deep learning project exploring how to recognize handwritten characters both letters and digits — using convolutional neural networks.
+A personal deep learning project exploring how to recognize handwritten characters both letters and digits using convolutional neural networks.
 
 ##  Problem Statement
 
